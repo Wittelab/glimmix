@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_numvar_getdata",
+  "source_file": "HM1.SAS",
+  "source_blob_sha": "2b5728748b214fdbd60d099e870505b1a6a7f9d0",
+  "source_commit": "592674a68a6903ca5b9ce43a90578149e4679f14",
+  "notes": "The %numvar and %getdata utility macros from HM1.SAS, which HMMACRO.SAS uses to build fixed-format 'input' variable lists (X1..X12) and read the repo's design-matrix files. %numvar is reproduced verbatim (pure macro text). %getdata's infile target was adapted from a literal quoted disk path to a filename-temp fileref populated with five sample rows mirroring X_DAT's real 12-column shape, since the bundle must be self-contained (no sibling data files are uploaded by run_jenner.sh)."
+}

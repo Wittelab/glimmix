@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T06:24:00Z",
+  "_captured_run_id": "r_3c3750a91ada466e961203cdfcb93a97",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote mmeqsol (10 rows, 11 columns).",
+    "NOTE: Wrote xsampx (5 rows, 5 columns).",
+    "NOTE: Wrote zsampx (4 rows, 4 columns).",
+    "NOTE: PROC IML"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

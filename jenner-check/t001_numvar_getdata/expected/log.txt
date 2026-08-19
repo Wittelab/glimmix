@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option LS changed to 70.
+NOTE: Fileref XSAMP assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref xsamp (/tmp/work/r_81297dab6bb34eb38479057b7ead0058/work/9a01485e-eac5-4626-8e94-428d55ab296f/jenner_temp_XSAMP_3caa0a3033344f81bfcfe5fe5c1634fb.tmp)
+NOTE: DATA _null_ completed. Output written to fileref xsamp (/tmp/work/r_81297dab6bb34eb38479057b7ead0058/work/9a01485e-eac5-4626-8e94-428d55ab296f/jenner_temp_XSAMP_3caa0a3033344f81bfcfe5fe5c1634fb.tmp)
+NOTE: DATA X_datx
+
+NOTE: Reading from fileref xsamp (work/9a01485e-eac5-4626-8e94-428d55ab296f/jenner_temp_XSAMP_3caa0a3033344f81bfcfe5fe5c1634fb.tmp)
+
+NOTE: Read 5 rows from xsamp.
+NOTE: Wrote X_datx (5 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=X_datx
+
+NOTE: PROC PRINT completed: 5 observations printed, 13 variables
+NOTE: PROC CONTENTS data=X_datx
+
+NOTE: PROC CONTENTS completed: 5 observations, 13 variables

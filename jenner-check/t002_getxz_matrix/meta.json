@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_getxz_matrix",
+  "source_file": "HM1.SAS",
+  "source_blob_sha": "2b5728748b214fdbd60d099e870505b1a6a7f9d0",
+  "source_commit": "592674a68a6903ca5b9ce43a90578149e4679f14",
+  "notes": "The %getXZ macro from HM1.SAS: builds the hierarchical-modeling analysis dataset (Witte et al. 2000, Epidemiology 11:684-688) by reading first-stage (X, subject-indexed) and second-stage (Z, locus-indexed) design matrices, computing X*Z in PROC IML, merging with Y/W, and — on the semi=YES branch — reshaping the prior variance vector (tau) into a diagonal covariance-prior dataset. %numvar and %getXZ reproduced verbatim. %getdata's infile target adapted from a literal quoted disk path to filename-temp filerefs holding small samples (5 subjects x 4 loci, scaled down from the real 130x12/12x8 shapes but keeping X and Z conformable for X*Z). Also fixed dirr= at each %getdata call site to point at the right fileref, since the repo's own %getXZ passes dirr=&dir (always blank in HMMACRO.SAS) to a %getdata whose body never references the dirr parameter at all — a latent unused-parameter bug in the original macro, worth flagging."
+}

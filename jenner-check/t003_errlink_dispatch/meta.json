@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_errlink_dispatch",
+  "source_file": "glimmix.sas",
+  "source_blob_sha": "2a762f9466b84171ab75af171c12ced7b2df43c3",
+  "source_commit": "592674a68a6903ca5b9ce43a90578149e4679f14",
+  "notes": "The %errlink macro from glimmix.sas: the error-distribution/link-function dispatch table used by every %glimmix iteration to resolve the variance, deviance, eta/deta/mu/dmu formulas spliced into the IRLS working-response DATA step. Reproduced verbatim. Exercised with error=BINOMIAL (matching HMMACRO.SAS's own %glimmix call, which analyzes a binomial outcome) and, second, error=POISSON to show the same dispatcher on a different family/link pair. &intopt/&varlst (normally set upstream by %init inside the full %glimmix orchestration) are declared empty here since %errlink is called standalone. The full %glimmix macro itself was tried directly (small synthetic binomial mixed model, same shape as HMMACRO.SAS's call) but consistently hit the hosted API's 30-second anonymous-tier execution limit — the algorithm runs PROC MIXED at least 3 times per call (a pre-loop convergence-test run, >=1 %iterate loop pass, and a final run), and an isolated single PROC MIXED probe alone measured ~10s, so 3 sequential calls structurally exceed the window regardless of dataset size. That is a hosted-tier compute ceiling, not a Jenner correctness defect, so no regression test was filed for it."
+}
