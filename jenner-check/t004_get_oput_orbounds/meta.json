@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_get_oput_orbounds",
+  "source_file": "HM1.SAS",
+  "source_blob_sha": "2b5728748b214fdbd60d099e870505b1a6a7f9d0",
+  "source_commit": "592674a68a6903ca5b9ce43a90578149e4679f14",
+  "notes": "The %get_oput macro from HM1.SAS: the post-estimation step that slices the PROC MIXED mixed-model-equations solution (mmeqsol) into the second-stage covariate block (pi) and subject-level random-effect block (delta), reconstructs the combined covariance matrix, and back-transforms the first-stage estimates to odds ratios with 95% confidence bounds (Witte et al. 2000, Epidemiology 11:684-688). %numvar and %get_oput reproduced verbatim. mmeqsol is normally produced by %glimmix's iterative PROC MIXED fit (see t003's meta.json for why that macro itself times out on the hosted API); here a small symmetric positive-definite mock mmeqsol (10x11) stands in, sized so %get_oput's own p1/p2/d1/d2 block-index formulas (nvarW=2, nvarZ=3, nvarX=4) slice the pi/delta blocks exactly as they would from the repo's real 27x28 solution (nvarW=6, nvarZ=8, nvarX=12). X mirrors X_DAT's real magnitude; Z is scaled down from Z_DAT's raw units (column 1 runs into the tens of thousands there) since combined with the mock pi block it otherwise sends exp(b) to overflow -- the point is to demonstrate the odds-ratio back-transform on sane numbers, not reproduce Z_DAT's literal values."
+}

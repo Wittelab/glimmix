@@ -1,0 +1,103 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option LS changed to 70.
+NOTE: Fileref YSAMP assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref ysamp (/tmp/work/r_b74b8135bbef416aac7ffc3aa85a6a1f/work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_YSAMP_93c32da42ce148439a849dadc75b998d.tmp)
+NOTE: DATA _null_ completed. Output written to fileref ysamp (/tmp/work/r_b74b8135bbef416aac7ffc3aa85a6a1f/work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_YSAMP_93c32da42ce148439a849dadc75b998d.tmp)
+NOTE: Fileref WSAMP assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref wsamp (/tmp/work/r_b74b8135bbef416aac7ffc3aa85a6a1f/work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_WSAMP_eac06fa4fa714ffa8fe35f1a28d42546.tmp)
+NOTE: DATA _null_ completed. Output written to fileref wsamp (/tmp/work/r_b74b8135bbef416aac7ffc3aa85a6a1f/work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_WSAMP_eac06fa4fa714ffa8fe35f1a28d42546.tmp)
+NOTE: Fileref XSAMP assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref xsamp (/tmp/work/r_b74b8135bbef416aac7ffc3aa85a6a1f/work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_XSAMP_193cf12c20334bd595e54b17971708d2.tmp)
+NOTE: DATA _null_ completed. Output written to fileref xsamp (/tmp/work/r_b74b8135bbef416aac7ffc3aa85a6a1f/work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_XSAMP_193cf12c20334bd595e54b17971708d2.tmp)
+NOTE: Fileref ZSAMP assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref zsamp (/tmp/work/r_b74b8135bbef416aac7ffc3aa85a6a1f/work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_ZSAMP_6ba676b4f7d64e4ca024269fdb589639.tmp)
+NOTE: DATA _null_ completed. Output written to fileref zsamp (/tmp/work/r_b74b8135bbef416aac7ffc3aa85a6a1f/work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_ZSAMP_6ba676b4f7d64e4ca024269fdb589639.tmp)
+NOTE: Fileref TAUSAMP assigned to temp file.
+NOTE: DATA _null_
+
+NOTE: Writing to fileref tausamp (/tmp/work/r_b74b8135bbef416aac7ffc3aa85a6a1f/work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_TAUSAMP_4af06be40fd6413c98ca48ffe17566b3.tmp)
+NOTE: DATA _null_ completed. Output written to fileref tausamp (/tmp/work/r_b74b8135bbef416aac7ffc3aa85a6a1f/work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_TAUSAMP_4af06be40fd6413c98ca48ffe17566b3.tmp)
+NOTE: DATA ysampx
+
+NOTE: Reading from fileref ysamp (work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_YSAMP_93c32da42ce148439a849dadc75b998d.tmp)
+
+NOTE: Read 5 rows from ysamp.
+NOTE: Wrote ysampx (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA wsampx
+
+NOTE: Reading from fileref wsamp (work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_WSAMP_eac06fa4fa714ffa8fe35f1a28d42546.tmp)
+
+NOTE: Read 5 rows from wsamp.
+NOTE: Wrote wsampx (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA xsampx
+
+NOTE: Reading from fileref xsamp (work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_XSAMP_193cf12c20334bd595e54b17971708d2.tmp)
+
+NOTE: Read 5 rows from xsamp.
+NOTE: Wrote xsampx (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA zsampx
+
+NOTE: Reading from fileref zsamp (work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_ZSAMP_6ba676b4f7d64e4ca024269fdb589639.tmp)
+
+NOTE: Read 4 rows from zsamp.
+NOTE: Wrote zsampx (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC IML 
+
+
+NOTE: PROC IML elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA XZdata
+
+
+NOTE: Read 5 rows from XZdata.
+NOTE: Wrote XZdata (5 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA dataset
+
+NOTE: Stream 1 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 2 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 3 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+NOTE: Stream 4 processed 5 rows, max BY-group size: 1 (O(1) memory verified)
+
+NOTE: Wrote dataset (5 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA tau2
+
+NOTE: Reading from fileref tausamp (work/e34e54c9-da23-4487-9b91-45e2a567b10c/jenner_temp_TAUSAMP_4af06be40fd6413c98ca48ffe17566b3.tmp)
+
+NOTE: Read 4 rows from tausamp.
+NOTE: Wrote tau2 (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=dataset
+
+NOTE: PROC PRINT completed: 5 observations printed, 11 variables
+NOTE: PROC PRINT data=tau2
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables

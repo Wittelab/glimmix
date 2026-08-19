@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T06:20:00Z",
+  "_captured_run_id": "r_afb2e9c390474e9182b617d3e74f1cac",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "BINOMIAL/LOGIT resolved formulas:",
+    "eta(mu)  = log(mu/(1-mu))",
+    "POISSON/LOG resolved formulas:",
+    "eta(mu)  = log(mu)"
+  ],
+  "log_does_not_contain": ["ERROR:", "WARNING:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

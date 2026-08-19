@@ -1,0 +1,42 @@
+NOTE: Option OBS changed to 100.
+NOTE: Option LS changed to 70.
+options =
+intopt =
+varlst =
+error = BINOMIAL
+variance = mu*(1-mu)
+deviance = _wght*2*(_y*log(_y/mu) + (1-_y)*log((1-_y)/(1-mu)))
+link:  eta = log(mu/(1-mu))
+dlink:  deta = 1/(mu*(1-mu))
+invlink:  mu = exp(eta)/(1+exp(eta))
+NOTE: DATA _null_
+
+BINOMIAL/LOGIT resolved formulas:
+  errorfn  = BINOMIAL
+  variance = mu*(1-mu)
+  eta(mu)  = log(mu/(1-mu))
+  mu(eta)  = exp(eta)/(1+exp(eta))
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+options =
+intopt =
+varlst =
+error = POISSON
+variance = mu
+deviance = _wght*2*_y*log(_y/mu)
+link:  eta = log(mu)
+dlink:  deta = 1/mu
+invlink:  mu = exp(eta)
+NOTE: DATA _null_
+
+POISSON/LOG resolved formulas:
+  errorfn  = POISSON
+  variance = mu
+  eta(mu)  = log(mu)
+  mu(eta)  = exp(eta)
+
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

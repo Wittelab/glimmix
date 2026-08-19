@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T06:10:00Z",
+  "_captured_run_id": "r_81297dab6bb34eb38479057b7ead0058",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 5 rows from xsamp.",
+    "NOTE: Wrote X_datx (5 rows, 13 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 13 variables",
+    "NOTE: PROC CONTENTS completed: 5 observations, 13 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
